@@ -1,4 +1,4 @@
-# Introduction to Death in Mathematics
+# Introduction to Death
 
 ##  Ada Lovelace
 ###  Accomplishments
