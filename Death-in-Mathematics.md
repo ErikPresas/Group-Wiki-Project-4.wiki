@@ -1,12 +1,14 @@
-# Ada Lovelace
-## Accomplishments
+# Introduction to Death in Mathematics
+
+##  Ada Lovelace
+###  Accomplishments
  
 ***
-# Evariste Galois
-## Accomplishments
+##  Evariste Galois
+###  Accomplishments
 
 ***
-# Niels Henrik Abel
-## Accomplishments
+##  Niels Henrik Abel
+### Accomplishments
 
-# Connections to Teaching
+##  Connections to Teaching
