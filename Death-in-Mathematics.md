@@ -1,1 +1,5 @@
-Hello this is the slide where we talk about dead mathematicians and the possible effects it could of had.
+# Ada Lovelace
+***
+## Evariste Galois
+***
+### Niels Henrik Abel
