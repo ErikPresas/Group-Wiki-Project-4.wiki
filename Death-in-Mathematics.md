@@ -1,5 +1,5 @@
 # Ada Lovelace
 ***
-## Evariste Galois
+# Evariste Galois
 ***
-### Niels Henrik Abel
+# Niels Henrik Abel
