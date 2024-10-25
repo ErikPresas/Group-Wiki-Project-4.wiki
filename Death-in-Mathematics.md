@@ -1,6 +1,5 @@
 # Ada Lovelace
 ## Accomplishments
-
  
 ***
 # Evariste Galois
@@ -9,3 +8,5 @@
 ***
 # Niels Henrik Abel
 ## Accomplishments
+
+# Connections to Teaching
