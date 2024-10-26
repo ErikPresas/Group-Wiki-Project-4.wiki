@@ -1,6 +1,7 @@
 # Introduction to Death
 
 ## Ada Lovelace
+
 ### Mathematic Accomplishments
 ### Tragic End
  
