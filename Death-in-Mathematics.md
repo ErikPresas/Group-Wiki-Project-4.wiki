@@ -1,17 +1,20 @@
 # Introduction to Death
 
-##  Ada Lovelace
-###  Accomplishments
+## Ada Lovelace
+### Mathematic Accomplishments
+### Tragic End
  
 ***
 
-##  Évariste Galois
-###  Accomplishments
+## Évariste Galois
+### Mathematic Accomplishments
+### Tragic End
 
 ***
 
-##  Niels Henrik Abel
-### Accomplishments
+## Niels Henrik Abel
+### Mathematic Accomplishments
+### Tragic End
 
 ***
 
