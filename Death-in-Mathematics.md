@@ -2,19 +2,19 @@
 
 ## Ada Lovelace
 
-### Mathematic Accomplishments
+### Accomplishments
 ### Tragic End
  
 ***
 
 ## Évariste Galois
-### Mathematic Accomplishments
+### Accomplishments
 ### Tragic End
 
 ***
 
 ## Niels Henrik Abel
-### Mathematic Accomplishments
+### Accomplishments
 ### Tragic End
 
 ***
