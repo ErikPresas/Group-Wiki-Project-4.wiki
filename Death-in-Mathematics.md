@@ -3,18 +3,23 @@
 ## Ada Lovelace
 
 ### Accomplishments
+
 ### Tragic End
  
 ***
 
 ## Évariste Galois
+
 ### Accomplishments
+
 ### Tragic End
 
 ***
 
 ## Niels Henrik Abel
+
 ### Accomplishments
+
 ### Tragic End
 
 ***
@@ -22,6 +27,7 @@
 ##  Connections to Teaching
 
 # Conclusion
+
 ## References
 Barrow-Green, J. and Kaplansky, I. (2024, October 21). _Évariste Galois. Encyclopedia Britannica_. https://www.britannica.com/biography/Evariste-Galois
 
