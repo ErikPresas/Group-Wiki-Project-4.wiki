@@ -41,7 +41,25 @@ Another example of the math behind Beethoven's music can be seen when examining 
 https://www-personal.umd.umich.edu/~tmfiore/1/musictotal.pdf, Graph showing how the 19 chords (plus 5 additional) from Beethoven's 9th Symphony progress. Each vertex is a chord, and edges are denoted by the functions, L and R, applied to get to next chord
 
 ## Fibonacci Sequence and Music
+### Basics of the Fibonacci Sequence
+The **Fibonacci Sequence** is the mathematical sequence of numbers [1,1,2,3,5,8,13,21,etc.] where each number after the second is the sum of the two previous numbers (F<sub>n</sub> = F<sub>n-1</sub> + F<sub>n-2</sub>). This sequence of numbers was found by the Italian mathematician Fibonacci and was popularized in his famous work _Liber Abaci_. The initial problem that Fibonacci posed to his readers when using this sequence was to find out how many pairs of rabbits one would have if every month a pair produced a new pair and that new pairs could begin producing after 2 months (Encyclopaedia Britannica, 2024). The sequence is also found often occurring in nature, and so it is not a big leap to assume that one could find the sequence being expressed in music as well.
+
+![Fibonacci squares](https://github.com/user-attachments/assets/dbf58f77-6c4c-48f3-9ad2-57b280f69ad3)
+
+https://en.wikipedia.org/wiki/Fibonacci_sequence, Image demonstrating the Fibonacci Sequence using unit squares of equal size
+
+### Relations to Music
+When it comes to the general relations between the Fibonacci Sequence and music, the easiest place to begin looking is in the foundations of **octaves**, a series of eight notes occupying the interval between (and including) two notes. When looking at the **1**st note in a scale, a combination of notes **1** and **2** steps from the root tone then create the **3**rd and **5**th notes, which are the basic foundations of all chords. Furthermore, a scale is composed of **8** notes and there are **13** notes in the span of any note through its octave (Meisner, 2012).
+
+Another place in which the Fibonacci Sequence can be seen in music is within the keys of a piano. The number of keys involved when going up one octave of a note, C (lower octave) to C (higher octave), for example, is 13.  Of these 13 keys, 8 are white, and 5 are black. These keys are then further split into groups of 2 and 3 (Meisner, 2012). Another interesting property of how piano keys relate to the Fibonacci Sequence is how there are 8 notes in the octave scale and 13 notes in the chromatic scale. As can be seen in the image below, the Fibonacci numbers fall on the same keys for both types of scale (Meisner, 2012).
+
+![PianoFib](https://github.com/user-attachments/assets/d292bd0b-6931-483d-8cbc-079c8f545afc)
+
+https://www.goldennumber.net/music/, Image showing how the Fibonacci numbers (in red) fall on the same keys when looking at both the octave and chromatic scales
+
+One final, more specific example of the Fibonacci Sequence being present in music can be found in Chopin's Prelude op.8 in C major. The piece itself is 34 measures long with the climax of the piece occurring at bar 21. The first major chromatic event of the piece begins in bar 13, and the opening statement of the piece lasts 8 bars (Bruce, n.d.). From this, we can see the Fibonacci numbers [8,13,21,34] exist within just this one piece. Later on in the 1900's, many different composers began to write pieces centered around the use of the Fibonacci Sequence as well.
 
 ## Conclusion
+From everything talked about here, it is quite obvious to see that music and mathematics are inextricably linked. From the foundations of how notes are composed, to how a famous composer like Beethoven was able to use math to make music while deaf, to how the Fibonacci Sequence is present in different aspects of music, it is clear that music has some roots in mathematics.
 
 ## Sources
