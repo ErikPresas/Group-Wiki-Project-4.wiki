@@ -17,13 +17,13 @@ Non-Euclidean geometry is geometry that rejects the traditional rules that were 
 ***
 
 # N-Dimensional Vector Spaces
-A vector space is a set that is closed under a finite amount of of both vector addition and scalar multiplication. A basic example is where every element is represented by a list of real numbers. 
+A vector space is a set that is closed under a finite amount of vector addition and scalar multiplication. A basic example is where every element is represented by a list of real numbers. 
 
 # Arthur Cayley
 
 ![image](https://github.com/user-attachments/assets/d959ae88-9bdc-45f2-a069-11926416884e)
 
-Arthur Cayley was born on August 16, 1821 in Richmond, Surrey, England and died January 26, 1895. During his life, he contributed a lot towards geometry and mathematics, but his contribution to geometry was focused on analytical geometry where he would find out that came up with projective geometry. After that, he then soon realized that Euclidean geometry is just a special case of projective geometry.
+Arthur Cayley was born on August 16, 1821, in Richmond, Surrey, England, and died on January 26, 1895. During his life, he contributed a lot towards geometry and mathematics, but his contribution to geometry was focused on analytical geometry where he would find out that came up with projective geometry. After that, he then soon realized that Euclidean geometry is just a special case of projective geometry.
 
 ### Projective Geometry
 Projective Geometry is with the field of Euclidean geometry but the existence of distance or angle is measured. This kind of geometry is only understood to have points and lines. 
@@ -31,12 +31,12 @@ Projective Geometry is with the field of Euclidean geometry but the existence of
 
 ***
 # Felix Klein
-During the 19th century, many chan
-
-### The Klein Bottle
-![image](https://github.com/user-attachments/assets/cac6b2db-ba2b-489d-81b6-b63281bc0093)
 ![image](https://github.com/user-attachments/assets/65d17515-c10a-429e-9766-fcb81e540246)
 
+Felix Klein was a German Mathematician born in 1849 and dies in 1925 and was known for his contributions to non-Euclidean geometry and creation to the Erlangen Program. Then at the age of 22, he published two papers on both Euclidean and non-Euclidean geometry and went on to present another paper that would connect conformal mapping and potential theory using fluid dynamics. 
+### The Klein Bottle
+
+![image](https://github.com/user-attachments/assets/cac6b2db-ba2b-489d-81b6-b63281bc0093)
 
 The Klein bottle was created by the mathematician Felix Klein in 1882 who got the shape but finding two ends of a cylindrical surface that were opposite of each other to create a torus. But unlike a similar shape of being a Mobius strip such that if you follow a side you will end up on the inside, the Klein bottle has an interior.
 
