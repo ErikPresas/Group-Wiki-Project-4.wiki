@@ -1,6 +1,7 @@
 Introduction to Death
 
 ## Ada Lovelace
+
 [**Ada Lovelace**](https://www.britannica.com/biography/Ada-Lovelace) was born December 10, 1815, Piccadilly Terrace, Middlesex, and she died November 27, 1852, Marylebone. She was an English mathematician who was a daughter of a famous poet [Lord Byron](https://www.britannica.com/biography/Lord-Byron-poet) and Annabella Milbanke Byron (Britannica, 1999, para. 1). Due to the Lord’s constant cheating Annabella left him, and Lord Byron left Ada Lovelace behind as he ran to Italy (Strawn, 2023, para. 15). Annabella thought Lord Byron was plagued by madness and worried that her daughter would soon follow, but she thought it could be avoided if Lovelace was distracted by mathematics (Strawn, 2023, para. 16). Then Lovelace was taught mathematics by **private tutors** and was **self-educated** as she may have inherited an unfortunate trait from her father (Britannica, 1999, para. 2). Ada Lovelace had an affair with one of her tutors and tried to elope with him, but her mother was tipped off by a relative of the tutors (Strawn, 2023, para. 16). So, Ada Lovelace ended up marrying William King who was made Earl of Lovelace and so Ada Lovelace became Countess of Lovelace (Strawn, 2023, para. 16). _**Fun fact**_, Ada Lovelace had love for _gambling_ and was constantly in _scandals with other men_ (Strawn, 2023, para. 16). 
 
 
@@ -9,6 +10,7 @@ Introduction to Death
 _Portrait of Ada Lovelace by Margaret Carpenter, 1836. https://cdn.britannica.com/31/187431-050-117E094C/Ada-Lovelace.jpg_
 
 ### Accomplishments
+
 Ada Lovelace took the time and translated and annotated an article written by an Italian mathematician and engineer Lugi Federico Menabrea, "Notions sur la machine analytique de Charles Babbage", which translate to English is the “Elements of Charles Babbage’s [Analytical Machine](https://www.britannica.com/technology/Analytical-Engine)” (Britannica, 1999, para. 3). In the article Lovelace comes up with a proposal that the Analytical Engine of Charles Babbage could be programmed to do more than just simple calculations and could be programmed to compute [Bernoulli Numbers](https://mathworld.wolfram.com/BernoulliNumber.html) through a method that could manipulate symbols and create complex algorithms, which today is conceptually a computer program (Strawn, 2023, para. 23). Lovelace conceptually came up with the 1st computer program is considered the “_**First Computer Programmer**_” and that she “foresaw its potential beyond mere calculations” (Strawn,2023, para. 23). So, she effectively used what she knew for mathematics and created a program in which mathematics is done laying the foundation of computer science and programming. 
 
 ![A portion (completed 1910) of Charles Babbage's Analytical Engine. Only partially built at the time of Babbage's death in 1871, this portion contains the "mill" (functionally analogous to a modern computer's central processing unit) and a printing mechanism.](https://cdn.britannica.com/31/172531-050-E009D42C/portion-Charles-Babbage-Analytical-Engine-death-mill-1871.jpg) 
@@ -22,6 +24,7 @@ Ada Lovelace would reach a tragic end dying November 27, 1852, Marylebone, to [u
 ***
 
 ## Évariste Galois
+
 [**Évariste Galois**](https://www.britannica.com/biography/Evariste-Galois) was a French Mathematician born October 25, 1811, Bourg-la-Reine, near Paris, France, and dies May 31, 1832, Paris (Barrow-Green & Kaplansky, 1998, para. 1). Évariste Galois’s father Nicolas-Gabriel Galois was elected mayor and Évariste Galois was home schooled until 1823 (Barrow-Green & Kaplansky, 1998, para. 1). However, when Évariste Galois entered the Collège Royal de Louis-le-Grand he had some mediocre and poor teachers (Barrow-Green & Kaplansky, 1998, para. 3). So, Évariste Galois was uninspired and wasting his talents as his talent in math was not quite lit a blaze by his teachers. Thanks to [**Adrien-Marie Legendre**](https://www.britannica.com/biography/Adrien-Marie-Legendre) and [**Joseph-Louis Lagrange**](https://www.britannica.com/biography/Joseph-Louis-Lagrange-comte-de-lEmpire), Évariste Galois was able to learn _geometry_ and _algebra_ respectively, but that ignited his talent in math allowing it to start blossoming (Barrow-Green & Kaplansky, 1998, para. 2). Then one of his teachers, Louis Richard, finally started making Évariste Galois think leading him to try to find the solution of algebraic equations (Barrow-Green & Kaplansky, 1998, para. 3). Évariste Galois tried to publish a couple papers in his life and a lot of them, even if he rewrote them, would go missing or get lost whenever he submitted them to academies and such (Barrow-Green & Kaplansky, 1998). Unfortunately, his father ended up committing suicide the same year Évariste Galois would enroll as a student teacher at the École Normale Supérieure (Barrow-Green & Kaplansky, 1998, para. 5). _**Fun fact**_, Évariste Galois was arrested twice for some of his republican activities; was acquitted the first time, but spent half a year in prison on the second charge (Barrow-Green & Kaplansky, 1998, para. 6).
 
 ![Évariste Galois, detail of an engraving, 1848, after a drawing by Alfred Galois.](https://cdn.britannica.com/16/11616-050-62AE03EB/Evariste-Galois-detail-engraving-Alfred-drawing-1848.jpg)
@@ -30,7 +33,11 @@ _Évariste Galois, detail of an engraving, 1848, after a drawing by Alfred Galoi
 
 ### Accomplishments
 
+Évariste Galois provided a theory that is now known as group theory which is able to determine if an algebraic equation can be solved by radials (Barrow-Green & Kaplansky, 1998, para. 1). Évariste Galois was able to show this by using the solvability that a group of [**automorphisms**](https://mathworld.wolfram.com/GroupAutomorphism.html) are solvable if and only if solvable by radicals is possible (Barrow-Green & Kaplansky, 1998, para. 4). Unfortunately, his memoir on the theory of equations had to be sent to the Academy for publishing three separate times due to it disappearing or getting lost, but even after all that the judges thought there was a significant error, which of course there was none (Barrow-Green & Kaplansky, 1998, para. 6). However, when he was sensing his death was looming Évariste Galois wrote his last testament to his friend Auguste Chevalier, which summarized his work and included theorems and such (Barrow-Green & Kaplansky, 1998, para. 7). These manuscripts eventually found their way to Joseph Liouville who would annotate them and have them published in 1846 in the Journal de Mathématiques Pures et Appliquées, but Évariste Galois' group theory would not be accepted into mathematics until the publication of Camille Jordan's Traité des Substitutions in 1870 (Barrow-Green & Kaplansky, 1998, para. 8).
+
 ### Tragic End
+
+Évariste Galois perished during a duel in Paris and is thought "that it was his own insistence that the duel was staged and fought to look like a police ambush" (Barrow-Green & Kaplansky, 1998, para. 7).
 
 ***
 
@@ -47,6 +54,9 @@ _Évariste Galois, detail of an engraving, 1848, after a drawing by Alfred Galoi
 # Conclusion
 
 ## References
+
+Barile, M., Rowland, T., & Weisstein, E. (n.d.). Group automorphism. from Wolfram MathWorld. https://mathworld.wolfram.com/GroupAutomorphism.html 
+
 Barrow-Green, J. and Kaplansky, I. (2024, October 21). _Évariste Galois. Encyclopedia Britannica_. https://www.britannica.com/biography/Evariste-Galois
 
 Britannica, T. Editors of Encyclopaedia (2024, September 11). _Ada Lovelace_. _Encyclopedia Britannica_. https://www.britannica.com/biography/Ada-Lovelace
