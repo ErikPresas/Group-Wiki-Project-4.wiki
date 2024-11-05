@@ -6,3 +6,31 @@ Augustin-Louis Cauchy was born in Paris, France on August 21, 1789. He was born 
 
 ![15-Cauchy](https://github.com/user-attachments/assets/ce56347b-33cc-4fe6-ae55-01c83c74de5a)
 https://www.wonders-of-the-world.net/Eiffel-Tower/Pantheon/Augustin-Cauchy.php
+
+# Cauchy's Rigor
+
+## Rigorous Definitions
+Rigor is the main characteristic ascribed to the writings of Cauchy. Prior to Cauchy’s work, one issue that plagued mathematical education is that it relied heavily on the natural intuition of the students (Practice Bruno Belhoste). A great example of Cauchy’s rigor is the way he went about defining a limit. Cauchy wanted to shift from the reliance on geometric intuition when considering limits; he preferred an approach that was based on arithmetic (History of calculus). He stated that “When the successive values attributed to a variable approach indefinitely a fixed value to end by differing from it by as little as one wishes, this last is called the limit of all the others.” This is interesting because Cauchy considered infinitesimals dependent variables, as opposed to other mathematicians who thought of infinitesimals as very small, fixed numbers (a history of mathmatics). 
+
+## Rigorous Theorems
+One of Cauchy’s most well-known theorems is Cauchy’s Criterion for a converging series. Its is written as follows:
+
+The sequence x<sub>n</sub> converges to something if and only if this holds: for every ε > 0 there exists K such that |x<sub>n</sub> – x<sub>m</sub>| < ε whenever n, m>K.
+
+Meaning, a sequence will converge if the terms of the sequence become arbitrarily close to each other as the index “n” increases. This is a great example of Cauchy's theorem rigor. Previously people knew that the terms in a sequence approached a certain value, but there was no concrete agreed upon way of defining this convergence. What Cauchy did with this theorem was provide a precise method of testing for divergence mathematically. This way was additionally beneficial as it did not rely on using tedious Euclidean geometric proofs.
+
+# The Influential Writings of Cauchy
+
+
+
+   
+![cauchy_cours_danalyse_2_104](https://github.com/user-attachments/assets/1b3ba3b5-ff80-4033-9227-ad32ef8950d1)
+https://old.maa.org/press/periodicals/convergence/mathematical-treasure-cauchy-s-cours-d-analyse
+
+Pictured above are two pages from Cauchy’s most famous text Cours d’Analyse. It states that if two continuous functions are added or multiplied together, their sum or product is the same function of the sum or product of the same variables.
+
+
+
+
+
+ 
