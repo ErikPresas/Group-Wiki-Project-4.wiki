@@ -18,7 +18,7 @@ Non-Euclidean geometry is geometry that rejects the traditional rules that were 
 
 
 # Arthur Cayley
-***
+
 ![image](https://github.com/user-attachments/assets/d959ae88-9bdc-45f2-a069-11926416884e)
 
 Arthur Cayley was born on August 16, 1821 in Richmond, Surrey, England and died January 26, 1895. During his life, he contributed a lot towards geometry and mathematics, but his contribution to geometry was focused on analytical geometry where he would find out that came up with projective geometry. After that, he then soon realized that Euclidean geometry is just a special case of projective geometry. Then later he would
