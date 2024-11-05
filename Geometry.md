@@ -40,9 +40,11 @@ The Klein bottle was created by the mathematician Felix Klein in 1882 who got th
 
 ### The Tesseract
 ![image](https://github.com/user-attachments/assets/75fc820d-3107-4252-b430-35f39a3a272d)
-https://www.scienceabc.com/wp-content/uploads/ext-www.scienceabc.com/wp-content/uploads/2018/03/Net_of_tesseract-1.gif-.gif
+![image](https://github.com/user-attachments/assets/35c49455-7947-4d90-a5ab-f9dc5bde8ba3)
 
-The tesseract also known as a hypercube is a 4d object that is made up of only squares. This shape is a closed figure with all their lines having equal length and meeting at 90 degrees. 
+
+The tesseract also known as a hypercube was first introduced to the world in 1888 by Charles Howard Hinton. is a 4d object that is made up of only squares. This shape is a closed figure with all their lines having equal length and meeting at 90 degrees. The shape can be viewed within our third dimension by using 8 additional cubes
+![image](https://github.com/user-attachments/assets/05c95a7a-8257-4ec7-b5e6-700cbbc807ec)
 
 
 
