@@ -33,7 +33,12 @@ _Évariste Galois, detail of an engraving, 1848, after a drawing by Alfred Galoi
 
 ### Accomplishments
 
-Évariste Galois provided a theory that is now known as group theory which is able to determine if an algebraic equation can be solved by radials (Barrow-Green & Kaplansky, 1998, para. 1). Évariste Galois was able to show this by using the solvability that a group of [**automorphisms**](https://mathworld.wolfram.com/GroupAutomorphism.html) are solvable if and only if solvable by radicals is possible (Barrow-Green & Kaplansky, 1998, para. 4). Unfortunately, his memoir on the theory of equations had to be sent to the Academy for publishing three separate times due to it disappearing or getting lost, but even after all that the judges thought there was a significant error, which of course there was none (Barrow-Green & Kaplansky, 1998, para. 6). However, when he was sensing his death was looming Évariste Galois wrote his last testament to his friend Auguste Chevalier, which summarized his work and included theorems and such (Barrow-Green & Kaplansky, 1998, para. 7). These manuscripts eventually found their way to Joseph Liouville who would annotate them and have them published in 1846 in the Journal de Mathématiques Pures et Appliquées, but Évariste Galois' group theory would not be accepted into mathematics until the publication of Camille Jordan's Traité des Substitutions in 1870 (Barrow-Green & Kaplansky, 1998, para. 8).
+Évariste Galois provided a theory that is now known as group theory which is able to determine if an algebraic equation can be solved by radials (Barrow-Green & Kaplansky, 1998, para. 1). Évariste Galois was able to show this by using the solvability that a group of [**automorphisms**](https://mathworld.wolfram.com/GroupAutomorphism.html) are solvable if and only if solvable by radicals is possible (Barrow-Green & Kaplansky, 1998, para. 4). Unfortunately, his memoir on the theory of equations had to be sent to the Academy for publishing three separate times due to it disappearing or getting lost, but even after all that the judges thought there was a significant error, which of course there was none (Barrow-Green & Kaplansky, 1998, para. 6). However, when he was sensing his death was looming Évariste Galois wrote his last testament to his friend Auguste Chevalier, which summarized his work and included theorems and such (Barrow-Green & Kaplansky, 1998, para. 7). These manuscripts eventually found their way to [**Joseph Liouville**](https://www.britannica.com/biography/Joseph-Liouville) who would annotate them and have them published in 1846 in the _Journal de Mathématiques Pures et Appliquées_, but Évariste Galois' [_**group theory**_](https://www.britannica.com/science/group-theory) would not be accepted into mathematics until the publication of Camille Jordan's _Traité des Substitutions_ in 1870 (Barrow-Green & Kaplansky, 1998, para. 8).
+
+![A group automorphism is an isomorphism from a group to itself.](https://mathworld.wolfram.com/images/eps-svg/GroupAutomorphism_951.svg) 
+
+A group automorphism where it is an isomorphism from a group to itself where the group G = {1, -1, i, -1} https://mathworld.wolfram.com/images/eps-svg/GroupAutomorphism_951.svg (_**Note:**_ do not use dark mode it makes this really hard to see!)
+
 
 ### Tragic End
 
@@ -51,8 +56,6 @@ _Évariste Galois, detail of an engraving, 1848, after a drawing by Alfred Galoi
 
 ##  Connections to Teaching
 
-# Conclusion
-
 ## References
 
 Barile, M., Rowland, T., & Weisstein, E. (n.d.). Group automorphism. from Wolfram MathWorld. https://mathworld.wolfram.com/GroupAutomorphism.html 
@@ -64,6 +67,10 @@ Britannica, T. Editors of Encyclopaedia (2024, September 11). _Ada Lovelace_. _E
 Britannica. (2024, October 26). Ada Lovelace. Encyclopædia Britannica. https://www.britannica.com/biography/Ada-Lovelace#/media/1/349551/218453 
 
 Britannica, T. Editors of Encyclopaedia (2024, September 14). Adrien-Marie Legendre. Encyclopedia Britannica. https://www.britannica.com/biography/Adrien-Marie-Legendre
+
+Britannica, T. Editors of Encyclopaedia (2024, September 3). group theory. Encyclopedia Britannica. https://www.britannica.com/science/group-theory
+
+Britannica, T. Editors of Encyclopaedia (2024, September 4). Joseph Liouville. Encyclopedia Britannica. https://www.britannica.com/biography/Joseph-Liouville
 
 Britannica, T. Editors of Encyclopaedia (2024, August 1). _Niels Henrik Abel. Encyclopedia Britannica_. https://www.britannica.com/biography/Niels-Henrik-Abel
 
