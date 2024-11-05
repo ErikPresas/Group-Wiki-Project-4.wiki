@@ -48,6 +48,8 @@ _A group automorphism where it is an isomorphism from a group to itself where th
 
 ## Niels Henrik Abel
 
+[**Niel Henrik Abel**](https://www.britannica.com/biography/Niels-Henrik-Abel) was a Norwegian mathematician who was born August 5, 1802, island of Finnøy, near Stavanger, Norway, and then died April 6, 1829, Froland (Britannic, 2024, para. 1). Abel’s father was not well off as a Lutheran minister and his father moved the family to the parish of Gjerstad (Britannic, 2024, para. 2). Like his father, Abel went to a more religious school in Oslo where unlike Évariste Galois not stifled by unsupportive teachers and his talent was quickly recognized (Britannic, 2024, para. 2). Abel was discovered by a newer teacher Bernt Michael Holmboe would light the blaze in Abel’s heart by introducing him to mathematical literature and proposing his own original problems for Abel to solve (Britannic, 2024, para. 2). The works Abel read to prepare himself to start his own works were Sir Isaac Newton, Leonhard Euler, Joseph-Louis Lagrange, and [**Cal Friedrich Gauss**](https://www.britannica.com/biography/Carl-Friedrich-Gauss) as they were considered the classic literatures of mathematics (Britannic, 2024, para. 2). Abel’s teacher Bernt not only helped him realize his talents and desires but also raised some money to ensure that Abel would be able to attend the University of Christiania after his father died (Britannic, 2024, para. 3). Abel would go on to spend the winter of 1825-26 in Berlin where he would meet his close friend and mentor [**August Leopold Crelle**](https://www.britannica.com/biography/August-Leopold-Crelle) (Britannic, 2024, para. 5). Unfortunately, during his return to Norway he was very sick and suffering not only from the sickness but also a large amount of debt (Britannic, 2024, para. 7). However, he would not let this sickness keep him down and would continue his desire of researching math as much as possible regardless of his health (Britannic, 2024, para. 7).  
+
 ### Accomplishments
 
 ### Tragic End
@@ -72,6 +74,8 @@ Britannica. (2024, October 26). _Ada Lovelace. Encyclopædia Britannica_. https:
 
 Britannica, T. Editors of Encyclopaedia (2024, September 14). _Adrien-Marie Legendre. Encyclopedia Britannica_. https://www.britannica.com/biography/Adrien-Marie-Legendre
 
+Britannica, T. Editors of Encyclopaedia (2024, October 2). _August Leopold Crelle. Encyclopedia Britannica_. https://www.britannica.com/biography/August-Leopold-Crelle
+
 Britannica, T. Editors of Encyclopaedia (2002, August 30). _automorphism. Encyclopedia Britannica_. https://www.britannica.com/science/automorphism
 
 Britannica, T. Editors of Encyclopaedia (2024, September 3). _group theory. Encyclopedia Britannica_. https://www.britannica.com/science/group-theory
@@ -81,6 +85,8 @@ Britannica, T. Editors of Encyclopaedia (2024, September 4). _Joseph Liouville. 
 Britannica, T. Editors of Encyclopaedia (2024, August 1). _Niels Henrik Abel. Encyclopedia Britannica_. https://www.britannica.com/biography/Niels-Henrik-Abel
 
 Freiberger, Paul A. and Swaine, Michael R.. _"Analytical Engine". Encyclopedia Britannica_, 30 Oct. 2024, https://www.britannica.com/technology/Analytical-Engine. Accessed 5 November 2024.
+
+Gray, J. John (2024, September 28). _Carl Friedrich Gauss. Encyclopedia Britannica_. https://www.britannica.com/biography/Carl-Friedrich-Gauss
 
 Marchand, L. A. (2024, September 14). _Lord Byron. Encyclopedia Britannica_. https://www.britannica.com/biography/Lord-Byron-poet
 
