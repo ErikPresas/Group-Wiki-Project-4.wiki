@@ -1,11 +1,20 @@
 # Introduction to Death
 
 ## Ada Lovelace
+Ada Lovelace was born December 10, 1815, Piccadilly Terrace, Middlesex, and she died November 27, 1852, Marylebone. She was an English mathematician who was a daughter of a famous poet Lord Byron and Annabella Milbanke Byron (Britannica, 1). Due to the Lord’s constant cheating Annabella left him, and Lord Byron left Ada Lovelace behind as he ran to Italy (Strawn, 15). Annabella thought Lord Byron was plagued by madness and worried that her daughter would soon follow, but she thought it could be avoided if Lovelace was distracted by mathematics (Strawn, 16).
+
+ ![](https://www.britannica.com/biography/Ada-Lovelace#/media/1/349551/218453)
+
+![](https://www.amazon.com/Golden-Picture/dp/B000HWRMRU)
+
+Then Lovelace was taught mathematics by private tutors and was self-educated as she may have inherited an unfortunate trait from her father (Britannica, 2). Ada Lovelace had an affair with one of her tutors and tried to elope with him, but her mother was tipped off by a relative of the tutors (Strawn, 16). So, Ada Lovelace ended up marrying William King who was made Earl of Lovelace and so Ada Lovelace became Countess of Lovelace (Strawn, 16). Fun fact, Ada Lovelace had love for gambling and was constantly in scandals with other men (Strawn, 16). 
 
 ### Accomplishments
 
 ### Tragic End
- 
+
+Ada Lovelace would reach a tragic end dying November 27, 1852, Marylebone, to uterine cancer at the young age of 36 (Strawn, 16).   
+
 ***
 
 ## Évariste Galois
