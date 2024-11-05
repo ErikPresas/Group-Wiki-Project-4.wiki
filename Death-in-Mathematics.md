@@ -11,7 +11,7 @@ _Portrait of Ada Lovelace by Margaret Carpenter, 1836. https://www.britannica.co
 
 ### Accomplishments
 
-Ada Lovelace took the time and translated and annotated an article written by an Italian mathematician and engineer Lugi Federico Menabrea, "_Notions sur la machine analytique de Charles Babbage_", which translate to English is the “Elements of Charles Babbage’s [Analytical Machine](https://www.britannica.com/technology/Analytical-Engine)” (Britannica, 2024, para. 3). In the article Lovelace comes up with a proposal that the Analytical Engine of Charles Babbage could be programmed to do more than just simple calculations and could be programmed to compute [Bernoulli Numbers](https://mathworld.wolfram.com/BernoulliNumber.html) through a method that could manipulate symbols and create complex algorithms, which today is conceptually a computer program (Strawn, 2023, para. 23). Lovelace conceptually came up with the 1st computer program is considered the “_**First Computer Programmer**_” and that she “foresaw its potential beyond mere calculations” (Strawn,2023, para. 23). So, she effectively used what she knew for mathematics and created a program in which mathematics is done laying the foundation of computer science and programming. 
+Ada Lovelace took the time and translated and annotated an article written by an Italian mathematician and engineer Lugi Federico Menabrea, "_Notions sur la machine analytique de Charles Babbage_", which translate to English is the “Elements of Charles Babbage’s [Analytical Machine](https://www.britannica.com/technology/Analytical-Engine)” (Britannica, 2024, para. 3). In the article Lovelace comes up with a proposal that the Analytical Engine of Charles Babbage could be programmed to do more than just simple calculations and could be programmed to compute [Bernoulli Numbers](https://mathworld.wolfram.com/BernoulliNumber.html) through a method that could manipulate symbols and create complex algorithms, which today is conceptually a computer program (Strawn, 2023, para. 23). **Lovelace conceptually came up with the 1st computer program is considered the “_**First Computer Programmer**_” and that she “foresaw its potential beyond mere calculations” (Strawn,2023, para. 23).** So, she effectively used what she knew for mathematics and created a program in which mathematics is done laying the foundation of computer science and programming. 
 
 ![A portion (completed 1910) of Charles Babbage's Analytical Engine. Only partially built at the time of Babbage's death in 1871, this portion contains the "mill" (functionally analogous to a modern computer's central processing unit) and a printing mechanism.](https://cdn.britannica.com/31/172531-050-E009D42C/portion-Charles-Babbage-Analytical-Engine-death-mill-1871.jpg) 
 
@@ -33,7 +33,7 @@ _Évariste Galois, detail of an engraving, 1848, after a drawing by Alfred Galoi
 
 ### Accomplishments
 
-Évariste Galois provided a theory that is now known as group theory which is able to determine if an algebraic equation can be solved by radials (Barrow-Green & Kaplansky, 2024, para. 1). Évariste Galois was able to show this by using the solvability that a group of [**automorphisms**](https://mathworld.wolfram.com/GroupAutomorphism.html) are solvable if and only if solvable by radicals is possible (Barrow-Green & Kaplansky, 2024, para. 4). Unfortunately, his memoir on the theory of equations had to be sent to the Academy for publishing three separate times due to it disappearing or getting lost, but even after all that the judges thought there was a significant error, which of course there was none (Barrow-Green & Kaplansky, 2024, para. 6). However, when he was sensing his death was looming Évariste Galois wrote his last testament to his friend Auguste Chevalier, which summarized his work and included theorems and such (Barrow-Green & Kaplansky, 2024, para. 7). These manuscripts eventually found their way to [**Joseph Liouville**](https://www.britannica.com/biography/Joseph-Liouville) who would annotate them and have them published in 1846 in the _Journal de Mathématiques Pures et Appliquées_, but Évariste Galois' [_**group theory**_](https://www.britannica.com/science/group-theory) would not be accepted into mathematics until the publication of Camille Jordan's _Traité des Substitutions_ in 1870 (Barrow-Green & Kaplansky, 2024, para. 8).
+Évariste Galois provided a theory that is now known as group theory which is able to determine if an algebraic equation can be solved by radials (Barrow-Green & Kaplansky, 2024, para. 1). Évariste Galois was able to show this by using the solvability that a group of **[**automorphisms**](https://mathworld.wolfram.com/GroupAutomorphism.html) are solvable if and only if solvable by radicals is possible** (Barrow-Green & Kaplansky, 2024, para. 4). Unfortunately, his memoir on the theory of equations had to be sent to the Academy for publishing three separate times due to it disappearing or getting lost, but even after all that the judges thought there was a significant error, which of course there was none (Barrow-Green & Kaplansky, 2024, para. 6). However, when he was sensing his death was looming Évariste Galois wrote his last testament to his friend Auguste Chevalier, which summarized his work and included theorems and such (Barrow-Green & Kaplansky, 2024, para. 7). These manuscripts eventually found their way to [**Joseph Liouville**](https://www.britannica.com/biography/Joseph-Liouville) who would annotate them and have them published in 1846 in the _Journal de Mathématiques Pures et Appliquées_, but Évariste Galois' [_**group theory**_](https://www.britannica.com/science/group-theory) would not be accepted into mathematics until the publication of Camille Jordan's _Traité des Substitutions_ in 1870 (Barrow-Green & Kaplansky, 2024, para. 8).
 
 ![A group automorphism is an isomorphism from a group to itself.](https://mathworld.wolfram.com/images/eps-svg/GroupAutomorphism_951.svg) 
 
@@ -56,6 +56,17 @@ _Niels Henrik Abel, lithograph after a drawing by Johan Gorbitz, 1826. https://w
 
 ### Accomplishments
 
+Abel’s first papers were about functional equations and integrals, which relate to our current unit about the development of calculus (Britannic, 2024, para. 4). Abel them publish another proof of his at his own expense “of the impossibility of solving algebraically the general equation of the fifth degree”, hoping for recognition (Britannic, 2024, para. 4). Abel went as far as sending his pamphlet to Gauss, who dismissed it not realizing that a famous problem that plagued the math world was settled by Abel (Britannic, 2024, para. 4). Then together with his friend Crelle they would found the journal called _Journal für die reine und angewandte Mathematik_ or in English _Journal for Pure and Applied Mathematics_, but it now commonly known as **Crelle’s Journal** (Britannic, 2024, para. 5). The journals would be a place where Abel would publish some of his famous work, but the most important of course was the volume that presented Abel’s [**Theory of elliptic functions**](https://www.jstor.org/stable/1967677?seq=11) (Britannic, 2024, para. 5).  Then as Abel went to Paris, he would publish a paper on the theory of integrals of algebraic functions and his results would be what is known as Abel’s Theorem and the basis for the later theory of [**Abelian integrals**](https://mathworld.wolfram.com/AbelianIntegral.html) and [**Abelian functions**](https://mathworld.wolfram.com/AbelianFunction.html) (Britannic, 2024, para. 6). Abelian integrals are also called hyperelliptic integrals and are typically in the form below where R(t) is a polynomial of degree greater than 4.
+
+![Abelian Integral](https://mathworld.wolfram.com/images/equations/AbelianIntegral/NumberedEquation1.svg)
+
+_An Abelian Integral are integrals in this form where R(t) is a polynomial with a degree greater than 4 https://mathworld.wolfram.com/AbelianIntegral.html_
+
+ _However, Abelian functions are the inverse function of an Abelian integral and can be defined by the below picture. These would be the biggest accomplishments Abel would come to develop in his short time here._
+
+![Abelian Function](https://mathworld.wolfram.com/images/equations/AbelianFunction/NumberedEquation1.svg)
+_An Abelian function can be defined by this equation and is an inverse function of an Abelian integral where the Abelian functions have two variables and four periods. https://mathworld.wolfram.com/AbelianFunction.html_
+ 
 
 
 ### Tragic End
@@ -72,7 +83,11 @@ After reading this you may or may not realize that you cannot help but think wha
 
 ## References
 
-Barile, M., Rowland, T., & Weisstein, E. (n.d.). _Group automorphism. from Wolfram MathWorld_. https://mathworld.wolfram.com/GroupAutomorphism.html 
+_Abelian function_. from Wolfram MathWorld. (n.d.). https://mathworld.wolfram.com/AbelianFunction.html 
+
+Abelian integral. from Wolfram MathWorld. (n.d.-b). https://mathworld.wolfram.com/AbelianIntegral.html 
+
+Barile, M., Rowland, T., & Weisstein, E. (n.d.). _Group automorphism_. from Wolfram MathWorld. https://mathworld.wolfram.com/GroupAutomorphism.html 
 
 Barrow-Green, J. and Kaplansky, I. (2024, October 21). _Évariste Galois. Encyclopedia Britannica_. https://www.britannica.com/biography/Evariste-Galois
 
@@ -101,6 +116,8 @@ Marchand, L. A. (2024, September 14). _Lord Byron. Encyclopedia Britannica_. htt
 Mayo Clinic. (n.d.). _Tuberculosis_. https://www.mayoclinic.org/diseases-conditions/tuberculosis/symptoms-causes/syc-20351250 
 
 Merriam-Webster. (n.d.). _Duel definition & meaning. Merriam-Webster_. https://www.merriam-webster.com/dictionary/duel 
+
+Mittag-Leffler, G. (1923). An Introduction to the Theory of Elliptic Functions. _Annals of Mathematics_, 24(4), 271–351. https://doi.org/10.2307/1967677
 
 National Cancer Institute. (n.d.). _Uterine cancer-patient version_. NCI. https://www.cancer.gov/types/uterine 
 
