@@ -29,7 +29,14 @@ Projective Geometry is with the field of Euclidean geometry but the existence of
 
 ***
 # Interesting Shapes at the time
-### The Klein Bottle'
+During the 19th century, many chan
+
+### The Klein Bottle
+![image](https://github.com/user-attachments/assets/cac6b2db-ba2b-489d-81b6-b63281bc0093)
+![image](https://github.com/user-attachments/assets/65d17515-c10a-429e-9766-fcb81e540246)
+
+
+The Klein bottle was created by the mathematician Felix Klein in 1882 who got the shape but finding two ends of a cylindrical surface that were opposite of each other to create a torus. But unlike a similar shape of being a Mobius strip such that if you follow a side you will end up on the inside, the Klein bottle has an interior.
 
 ### The Tesseract
 
