@@ -55,16 +55,29 @@ The tesseract also known as a hypercube was first introduced to the world in 188
 
 ### Refernces
 Carl Friedrich Gauss. History of Math and Technology. (2024, October 14). https://www.historymath.com/carl-friedrich-gauss/ 
+
 Crilly, T. (n.d.). Arthur Cayley. Encyclopædia Britannica. https://www.britannica.com/biography/Arthur-Cayley 
 Defintion & History of Geometry. (n.d.). https://courses.aiu.edu/STATISTICS/4/SESSION 4 HISTORY AND DEFINITION OF GEOMETRY.pdf 
+
 The Development of Non-Euclidean Geometry. The development of Non-Euclidean Geometry. (n.d.). https://www.math.brown.edu/tbanchof/Beyond3d/chapter9/section03.html#:~:text=His%20most%20significant%20contributions%20to%20geometry%20came%20in,was%20an%20astronomer%2C%20studying%20phenomena%20in%20the%20heavens. 
+
 Encyclopædia Britannica, inc. (2024, September 28). Carl Friedrich Gauss. Encyclopædia Britannica. https://www.britannica.com/biography/Carl-Friedrich-Gauss 
+
 Freiberger, M. (1970, January 6). Introducing the Klein bottle. Plus Maths. https://plus.maths.org/content/introducing-klein-bottle 
+
 Freudenthal, H. (2014, June 27). The main trends in the foundations of geometry in the 19th century. Studies in Logic and the Foundations of Mathematics. https://www.sciencedirect.com/science/article/abs/pii/S0049237X09706251 
+
 Katz, A., Maltby, H., & Gard, S. (n.d.). Projective geometry: Brilliant math & science wiki. Brilliant. https://brilliant.org/wiki/projective-geometry/ 
+
 Laboratory, N. H. M. F. (n.d.). Carl Friedrich Gauss. Magnet Academy. https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/carl-friedrich-gauss/ 
+
 Robin Wilson. (n.d.). Mathematics in the modern age - the 19th century ... https://www.gresham.ac.uk/sites/default/files/transcript/Mathematics in the modern age - The 19th century Revolution or evolution.pdf 
+
 Tesseract: Magic squares, Digital Art Illustration, walker art center. Pinterest. (2014, January 1). https://www.pinterest.com/pin/561753753492067036/ 
-Who was Felix Christian Klein? everything you need to know. Facts, Childhood, Family, Life History & Achievements of German Mathematician. (n.d.). https://www.thefamouspeople.com/profiles/felix-christian-klein-506.php 
+
+Who was Felix Christian Klein? everything you need to know. Facts, Childhood, Family, Life History & Achievements of 
+
+German Mathematician. (n.d.). https://www.thefamouspeople.com/profiles/felix-christian-klein-506.php 
+
 WolframAlpha. (n.d.). Vector space. from Wolfram MathWorld. https://mathworld.wolfram.com/VectorSpace.html 
 
