@@ -69,6 +69,8 @@ Sarton, G. (1921). _Evariste Galois. The Scientific Monthly_, 13(4), 363–375.
 
 Strawn, G. (2023). _Masterminds of Computer Design: Charles Babbage and Ada Lovelace. IT Professional_, IT Prof, 25(4), 7–10. https://doi.org/10.1109/MITP.2023.3297386 
 
+Struik, D. Jan (2024, April 6). Joseph-Louis Lagrange, comte de l’Empire. Encyclopedia Britannica. https://www.britannica.com/biography/Joseph-Louis-Lagrange-comte-de-lEmpire
+
 Weisstein, E. (n.d.). Bernoulli number. from Wolfram MathWorld. https://mathworld.wolfram.com/BernoulliNumber.html 
 
 Wilson, R. (2018). _19th-Century Algebra. Mathematical Intelligencer_, 40(2), 98. https://doi.org/10.1007/s00283-017-9757-3
