@@ -6,7 +6,8 @@ The discovery of Geometry can be traced back to the Babylonians where the basic 
 __[Carl Friedrich Gause](https://www.britannica.com/biography/Carl-Friedrich-Gauss)__
 
 ### Biography
-Carl Friedrich Gauss was a German mathematician who lived from the year 1777 to 1855 and contributed several mathematical topics, such as number theory, probability theory, astronomy, and geometry. Gauss was one of the first mathematicians to explore the concept of non-Euclidean geometry along with his analysis of surfaces. 
+Carl Friedrich Gauss was a German mathematician who was born in Brunswick, Holy Roman Empire, which is now modern-day Germany. He lived from 1777 to 1855, when at the age of 14 he studied at the University of Göttingen and finished his doctoral thesis at 22. He then went on to contribute several mathematical topics, such as number theory, probability theory, astronomy, and geometry. Gauss was one of the first mathematicians to explore the concept of non-Euclidean geometry and analyze surfaces. 
 
 ## Non-Euclidean Geometry
+Non-Euclidean geometry is geometry that rejects 
 
