@@ -12,8 +12,8 @@ The discovery of Geometry can be traced back to the Babylonians where the basic 
 Carl Friedrich Gauss was a German mathematician who was born in Brunswick, Holy Roman Empire, which is now modern-day Germany. He lived from 1777 to 1855, when at the age of 14 he studied at the University of Göttingen and finished his doctoral thesis at 22. He then went on to contribute several mathematical topics, such as number theory, probability theory, astronomy, and geometry. Gauss was one of the first mathematicians to explore the concept of non-Euclidean geometry and analyze surfaces. 
 
 # Non-Euclidean Geometry
-Non-Euclidean geometry is geometry that rejects the traditional rules that was set by Euclidean Geometry. 
-
+Non-Euclidean geometry is geometry that rejects the traditional rules that were set by Euclidean Geometry which was created by Euclid a Greek mathematician. One of the rules that separates Euclidean and non-Euclidean Geometry is the rejection of the parallel postulate. The parallel postulate is also known as Euclid's fifth postulate and it states that if a segment of a line intersects two straight lines forming two interior angles on the same side that are less than two right angles, then the two lines will eventually intersect as they extend, but non-Euclidean geometry explore what happens when the postulate is changed.
+![image](https://github.com/user-attachments/assets/9dc49c9a-7fd9-4ecb-99e3-d277f313c209)
 ***
 
 
