@@ -7,15 +7,15 @@ Introduction to Death
 
 ![Portrait of Ada Lovelace by Margaret Carpenter, 1836.](https://cdn.britannica.com/31/187431-050-117E094C/Ada-Lovelace.jpg)
 
-_Portrait of Ada Lovelace by Margaret Carpenter, 1836. https://cdn.britannica.com/31/187431-050-117E094C/Ada-Lovelace.jpg_
+_Portrait of Ada Lovelace by Margaret Carpenter, 1836. https://www.britannica.com/biography/Ada-Lovelace_
 
 ### Accomplishments
 
-Ada Lovelace took the time and translated and annotated an article written by an Italian mathematician and engineer Lugi Federico Menabrea, "Notions sur la machine analytique de Charles Babbage", which translate to English is the “Elements of Charles Babbage’s [Analytical Machine](https://www.britannica.com/technology/Analytical-Engine)” (Britannica, 2024, para. 3). In the article Lovelace comes up with a proposal that the Analytical Engine of Charles Babbage could be programmed to do more than just simple calculations and could be programmed to compute [Bernoulli Numbers](https://mathworld.wolfram.com/BernoulliNumber.html) through a method that could manipulate symbols and create complex algorithms, which today is conceptually a computer program (Strawn, 2023, para. 23). Lovelace conceptually came up with the 1st computer program is considered the “_**First Computer Programmer**_” and that she “foresaw its potential beyond mere calculations” (Strawn,2023, para. 23). So, she effectively used what she knew for mathematics and created a program in which mathematics is done laying the foundation of computer science and programming. 
+Ada Lovelace took the time and translated and annotated an article written by an Italian mathematician and engineer Lugi Federico Menabrea, "_Notions sur la machine analytique de Charles Babbage_", which translate to English is the “Elements of Charles Babbage’s [Analytical Machine](https://www.britannica.com/technology/Analytical-Engine)” (Britannica, 2024, para. 3). In the article Lovelace comes up with a proposal that the Analytical Engine of Charles Babbage could be programmed to do more than just simple calculations and could be programmed to compute [Bernoulli Numbers](https://mathworld.wolfram.com/BernoulliNumber.html) through a method that could manipulate symbols and create complex algorithms, which today is conceptually a computer program (Strawn, 2023, para. 23). Lovelace conceptually came up with the 1st computer program is considered the “_**First Computer Programmer**_” and that she “foresaw its potential beyond mere calculations” (Strawn,2023, para. 23). So, she effectively used what she knew for mathematics and created a program in which mathematics is done laying the foundation of computer science and programming. 
 
 ![A portion (completed 1910) of Charles Babbage's Analytical Engine. Only partially built at the time of Babbage's death in 1871, this portion contains the "mill" (functionally analogous to a modern computer's central processing unit) and a printing mechanism.](https://cdn.britannica.com/31/172531-050-E009D42C/portion-Charles-Babbage-Analytical-Engine-death-mill-1871.jpg) 
 
-_A portion of Charles Babbage's Analytical Engine. Only partially built at the time of Babbage's death in 1871, this portion contains the "mill" (functionally analogous to a modern computer's central processing unit) and a printing mechanism. https://cdn.britannica.com/31/172531-050-E009D42C/portion-Charles-Babbage-Analytical-Engine-death-mill-1871.jpg_
+_A portion of Charles Babbage's Analytical Engine. Only partially built at the time of Babbage's death in 1871, this portion contains the "mill" (functionally analogous to a modern computer's central processing unit) and a printing mechanism. https://www.britannica.com/technology/Analytical-Engine_
 
 ### Tragic End
 
@@ -29,7 +29,7 @@ Ada Lovelace would reach a tragic end dying November 27, 1852, Marylebone, to [u
 
 ![Évariste Galois, detail of an engraving, 1848, after a drawing by Alfred Galois.](https://cdn.britannica.com/16/11616-050-62AE03EB/Evariste-Galois-detail-engraving-Alfred-drawing-1848.jpg)
 
-_Évariste Galois, detail of an engraving, 1848, after a drawing by Alfred Galois. https://cdn.britannica.com/16/11616-050-62AE03EB/Evariste-Galois-detail-engraving-Alfred-drawing-1848.jpg_
+_Évariste Galois, detail of an engraving, 1848, after a drawing by Alfred Galois. https://www.britannica.com/biography/Evariste-Galois_
 
 ### Accomplishments
 
@@ -37,12 +37,12 @@ _Évariste Galois, detail of an engraving, 1848, after a drawing by Alfred Galoi
 
 ![A group automorphism is an isomorphism from a group to itself.](https://mathworld.wolfram.com/images/eps-svg/GroupAutomorphism_951.svg) 
 
-_A group automorphism where it is an isomorphism from a group to itself where the group is defined as G = {1, -1, i, -1} https://mathworld.wolfram.com/images/eps-svg/GroupAutomorphism_951.svg (**Note:** do not use dark mode it makes this really hard to see!)_
+_A group automorphism where it is an isomorphism from a group to itself where the group is defined as G = {1, -1, i, -1} https://mathworld.wolfram.com/GroupAutomorphism.html (**Note:** do not use dark mode it makes this really hard to see!)_
 
 
 ### Tragic End
 
-Évariste Galois perished during a duel in Paris and is thought "that it was his own insistence that the duel was staged and fought to look like a police ambush" (Barrow-Green & Kaplansky, 2024, para. 7).
+Évariste Galois perished at the young age of 20 during a [**duel**](https://www.merriam-webster.com/dictionary/duel) in Paris and is thought "that it was his own insistence that the duel was staged and fought to look like a police ambush" (Barrow-Green & Kaplansky, 2024, para. 7).
 
 ***
 
@@ -50,9 +50,17 @@ _A group automorphism where it is an isomorphism from a group to itself where th
 
 [**Niel Henrik Abel**](https://www.britannica.com/biography/Niels-Henrik-Abel) was a Norwegian mathematician who was born August 5, 1802, island of Finnøy, near Stavanger, Norway, and then died April 6, 1829, Froland (Britannic, 2024, para. 1). Abel’s father was not well off as a Lutheran minister and his father moved the family to the parish of Gjerstad (Britannic, 2024, para. 2). Like his father, Abel went to a more religious school in Oslo where unlike Évariste Galois not stifled by unsupportive teachers and his talent was quickly recognized (Britannic, 2024, para. 2). Abel was discovered by a newer teacher Bernt Michael Holmboe would light the blaze in Abel’s heart by introducing him to mathematical literature and proposing his own original problems for Abel to solve (Britannic, 2024, para. 2). The works Abel read to prepare himself to start his own works were Sir Isaac Newton, Leonhard Euler, Joseph-Louis Lagrange, and [**Cal Friedrich Gauss**](https://www.britannica.com/biography/Carl-Friedrich-Gauss) as they were considered the classic literatures of mathematics (Britannic, 2024, para. 2). Abel’s teacher Bernt not only helped him realize his talents and desires but also raised some money to ensure that Abel would be able to attend the University of Christiania after his father died (Britannic, 2024, para. 3). Abel would go on to spend the winter of 1825-26 in Berlin where he would meet his close friend and mentor [**August Leopold Crelle**](https://www.britannica.com/biography/August-Leopold-Crelle) (Britannic, 2024, para. 5). Unfortunately, during his return to Norway he was very sick and suffering not only from the sickness but also a large amount of debt (Britannic, 2024, para. 7). However, he would not let this sickness keep him down and would continue his desire of researching math as much as possible regardless of his health (Britannic, 2024, para. 7).  
 
+![Niels Henrik Abel, lithograph after a drawing by Johan Gorbitz, 1826.](https://cdn.britannica.com/42/28742-050-E596D301/lithograph-drawing-Niels-Henrik-Abel-Johan-Gorbitz-1826.jpg)
+
+_Niels Henrik Abel, lithograph after a drawing by Johan Gorbitz, 1826. https://www.britannica.com/biography/Niels-Henrik-Abel_
+
 ### Accomplishments
 
+
+
 ### Tragic End
+
+Abel still sick from the [**tuberculosis**](https://www.mayoclinic.org/diseases-conditions/tuberculosis/symptoms-causes/syc-20351250) that had earlier and his condition during the fall of 1828 deteriorated rapidly during a sled trip to visit his fiancée at Froland at the young age of 26 (Britannic, 2024, para. 8).
 
 ***
 
@@ -89,6 +97,10 @@ Freiberger, Paul A. and Swaine, Michael R.. _"Analytical Engine". Encyclopedia B
 Gray, J. John (2024, September 28). _Carl Friedrich Gauss. Encyclopedia Britannica_. https://www.britannica.com/biography/Carl-Friedrich-Gauss
 
 Marchand, L. A. (2024, September 14). _Lord Byron. Encyclopedia Britannica_. https://www.britannica.com/biography/Lord-Byron-poet
+
+Mayo Clinic. (n.d.). _Tuberculosis_. https://www.mayoclinic.org/diseases-conditions/tuberculosis/symptoms-causes/syc-20351250 
+
+Merriam-Webster. (n.d.). _Duel definition & meaning. Merriam-Webster_. https://www.merriam-webster.com/dictionary/duel 
 
 National Cancer Institute. (n.d.). _Uterine cancer-patient version_. NCI. https://www.cancer.gov/types/uterine 
 
