@@ -17,23 +17,30 @@ One of Cauchy’s most well-known theorems is Cauchy’s Criterion for a converg
 
 The sequence x<sub>n</sub> converges to something if and only if this holds: for every ε > 0 there exists K such that |x<sub>n</sub> – x<sub>m</sub>| < ε whenever n, m>K.
 
-Meaning, a sequence will converge if the terms of the sequence become arbitrarily close to each other as the index “n” increases. This is a great example of Cauchy's theorem rigor. Previously people knew that the terms in a sequence approached a certain value, but there was no concrete agreed upon way of defining this convergence. What Cauchy did with this theorem was provide a precise method of testing for divergence mathematically. This way was additionally beneficial as it did not rely on using tedious Euclidean geometric proofs.
+Meaning, a sequence will converge if the terms of the sequence become arbitrarily close to each other as the index “n” increases. This is a great example of Cauchy's theorem rigor. Previously people knew that the terms in a sequence approached a certain value, but there was no concrete agreed upon way of defining this convergence. What Cauchy did with this theorem was provide a precise method of testing for divergence mathematically. This way was additionally beneficial as it did not rely on using tedious Euclidean geometric proofs. The two photos below represent (above) a Cauchy Sequence, which converges, and (below) a sequence that does not converge.
+ 
+![Cauchy_sequence_illustration svg](https://github.com/user-attachments/assets/ba288781-0cb7-46cb-8690-32c2af28adf2)
+![Cauchy_sequence_illustration2 svg](https://github.com/user-attachments/assets/efb5fbc4-a7d6-4747-b2ee-cb13c83ebf93)
+https://en.wikipedia.org/wiki/Cauchy%27s_convergence_test
 
 # The Influential Writings of Cauchy
+Cauchy was no stranger to writing; having written hundreds of mathematical papers and memoirs. It is only natural that he would begin to write textbooks for the students attending his academy, E’cole Polytechnique. There was a belief held by the founders of the university that no mathematician is above writing textbooks containing elementary mathematics. This was regarded as a talent, for the mathematician must be able to clearly convey the content in the book. Cauchy was able to meet the challenge set by the faculty by publishing three texts that have gone on to inspire textbooks used to teach math today. (A history of mathematics). 
 
-
-
-   
+## The Three Texts
+### _Cours D'analyse (1821)_
+The most important of the three texts written by Cauchy, _Cours D’analyse_ is the first textbook that Cauchy would write during his professorship. In the introduction of the book Cauchy expresses his main objective writing “I have sought to give them all the rigor that one requires in geometry, so that one will never have to resort to reasons drawn from the generality of algebra.” He wants to eliminate the obscurity and vagueness that reigned in the study of analysis. This is the book in which Cauchy presented his definition of a limit mentioned previously, which would go on to be used until the 1870’s. It is also in this book that Cauchy provided students with solid definitions and theorems for the basis of calculus; this includes continuity, differentiability, and definite integrals. It is very impressive how the definitions in the book resemble the ones we still use to this day. For example, he states “the function f(x) is continuous within given limits if between these limits an infinitely small increment _i_ in the variable x always produces an infinitely small increment, f (x+_i_)-f(x), in the function itself.” This practically parallels the definition written in modern calculus textbooks.
 ![cauchy_cours_danalyse_2_104](https://github.com/user-attachments/assets/1b3ba3b5-ff80-4033-9227-ad32ef8950d1)
 https://old.maa.org/press/periodicals/convergence/mathematical-treasure-cauchy-s-cours-d-analyse
+Pictured above are two pages from Cauchy’s most famous text Cours d’Analyse. It states that if two continuous functions are added or multiplied together, their sum or product is the same function of the sum or product of the same variables. 
 
-Pictured above are two pages from Cauchy’s most famous text Cours d’Analyse. It states that if two continuous functions are added or multiplied together, their sum or product is the same function of the sum or product of the same variables. Cauchy was no stranger to writing; having written hundreds of mathematical papers and memoirs. It is only natural that he would begin to write textbooks for the students attending his academy, E’cole Polytechnique. There was a belief held by the founders of the university that no mathematician is above writing textbooks containing elementary mathematics. This was regarded as a talent, for the mathematician must be able to clearly convey the content in the book. Cauchy was able to meet the challenge set by the faculty by publishing three texts that have gone on to inspire textbooks used to teach math today. (A history of mathematics). 
+### _Calcul Infinitesimal and Calcul Diff’erentiel_
 
-# The Three Texts
-## _Cours D'analyse_
-The most important of the three texts written by Cauchy, _Cours D’analyse_ is the first textbook that Cauchy would write during his professorship. In the introduction of the book Cauchy expresses his main objective writing “I have sought to give them all the rigor that one requires in geometry, so that one will never have to resort to reasons drawn from the generality of algebra.” He wants to eliminate the obscurity and vagueness that reigned in the study of analysis. This is the book in which Cauchy presented his definition of a limit mentioned previously, which would go on to be used until the 1870’s. It is also in this book that Cauchy provided students with solid definitions and theorems for the basis of calculus; this includes continuity, differentiability, and definite integrals. It is very impressive how the definitions in the book resemble the ones we still use to this day. For example, he states “the function f(x) is continuous within given limits if between these limits an infinitely small increment _i_ in the variable x always produces an infinitely small increment, f (x+_i_)-f(x), in the function itself.” This practically parallels the definition written in modern calculus textbooks.
+Cauchy would later expand upon the calculus in _Cours D’analyse_ when he wrote two other tristes, _Calcul Infinitesimal_ (1823) and _Calcul Diff’erentiel_ (1829). In _Calcul Infinitesimal_ Cauchy dives deep into integration. Mathematicians preferred to think of integration as the inverse of differentiation. Although, this was not the only method being used in Cauchy’s time. Some mathematicians were able to evaluate difficult integrals approximately using sums. Cauchy combined both of these ideas when he wrote _Calcul Infinitesimal_. Below is the theorem Cauchy used; notice that it uses summation as mentioned previously.
+ ![Screenshot 2024-11-05 021902](https://github.com/user-attachments/assets/fb54c578-d0c3-433f-8c33-55d9493f719e)
+![Screenshot 2024-11-05 022538](https://github.com/user-attachments/assets/463fc09c-ab3b-4d4e-97c4-500308b303ee)
+https://digitalcommons.ursinus.edu/cgi/viewcontent.cgi?article=1011&context=triumphs_analysis
+Here is a graphical representation as well.
 
-## _Calcul Infinitesimal and Calcul Diff’erentiel_
 
 
 
