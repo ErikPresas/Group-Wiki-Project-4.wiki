@@ -24,6 +24,14 @@ Non-Euclidean geometry is geometry that rejects the traditional rules that were 
 Arthur Cayley was born on August 16, 1821 in Richmond, Surrey, England and died January 26, 1895. During his life, he contributed a lot towards geometry and mathematics, but his contribution to geometry was focused on analytical geometry where he would find out that came up with projective geometry. After that, he then soon realized that Euclidean geometry is just a special case of projective geometry.
 
 ### Projective Geometry
+Projective Geometry is with the field of Euclidean geometry but the existence of distance or angle is measured. This kind of geometry is only understood to have points and lines. 
+
+
+***
+# Interesting Shapes at the time
+### The Klein Bottle'
+
+### The Tesseract
 
 
 
@@ -45,4 +53,5 @@ Arthur Cayley was born on August 16, 1821 in Richmond, Surrey, England and died 
 6.)Laboratory, N. H. M. F. (n.d.). Carl Friedrich Gauss. Magnet Academy. https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/carl-friedrich-gauss/ 
 
 7.)Robin Wilson. (n.d.). Mathematics in the modern age - the 19th century ... https://www.gresham.ac.uk/sites/default/files/transcript/Mathematics in the modern age - The 19th century Revolution or evolution.pdf 
+
 
