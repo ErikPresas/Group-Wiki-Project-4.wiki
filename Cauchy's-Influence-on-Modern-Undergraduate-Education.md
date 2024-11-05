@@ -27,7 +27,7 @@ Meaning, a sequence will converge if the terms of the sequence become arbitraril
 ![cauchy_cours_danalyse_2_104](https://github.com/user-attachments/assets/1b3ba3b5-ff80-4033-9227-ad32ef8950d1)
 https://old.maa.org/press/periodicals/convergence/mathematical-treasure-cauchy-s-cours-d-analyse
 
-Pictured above are two pages from Cauchy’s most famous text Cours d’Analyse. It states that if two continuous functions are added or multiplied together, their sum or product is the same function of the sum or product of the same variables.
+Pictured above are two pages from Cauchy’s most famous text Cours d’Analyse. It states that if two continuous functions are added or multiplied together, their sum or product is the same function of the sum or product of the same variables. Cauchy was no stranger to writing; having written hundreds of mathematical papers and memoirs. It is only natural that he would begin to write textbooks for the students attending his academy, E’cole Polytechnique. There was a belief held by the founders of the university that no mathematician is above writing textbooks containing elementary mathematics. This was regarded as a talent, for the mathematician must be able to clearly convey the content in the book. Cauchy was able to meet the challenge set by the faculty by publishing three texts that have gone on to inspire textbooks used to teach math today. (A history of mathematics). 
 
 
 
