@@ -39,8 +39,9 @@ During the 19th century, many chan
 The Klein bottle was created by the mathematician Felix Klein in 1882 who got the shape but finding two ends of a cylindrical surface that were opposite of each other to create a torus. But unlike a similar shape of being a Mobius strip such that if you follow a side you will end up on the inside, the Klein bottle has an interior.
 
 ### The Tesseract
+![image](https://github.com/user-attachments/assets/75fc820d-3107-4252-b430-35f39a3a272d)
 
-
+The tesseract also known as a hypercube is a 4d object that is made up of only squares. This shape is a closed figure with all their lines having equal length and meeting at 90 degrees. 
 
 
 
