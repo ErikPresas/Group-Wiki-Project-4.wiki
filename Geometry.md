@@ -3,12 +3,31 @@ The discovery of Geometry can be traced back to the Babylonians where the basic 
 ***
 # Carl Friedrich Gauss
 ![image](https://github.com/user-attachments/assets/d0c562b1-5e1b-4dfc-bc41-d56ac6e14839)
-__
-[Carl Friedrich Gause](https://www.britannica.com/biography/Carl-Friedrich-Gauss)__
+
+[Carl Friedrich Gause](https://www.britannica.com/biography/Carl-Friedrich-Gauss)
 
 ### Biography
 Carl Friedrich Gauss was a German mathematician who was born in Brunswick, Holy Roman Empire, which is now modern-day Germany. He lived from 1777 to 1855, when at the age of 14 he studied at the University of Göttingen and finished his doctoral thesis at 22. He then went on to contribute several mathematical topics, such as number theory, probability theory, astronomy, and geometry. Gauss was one of the first mathematicians to explore the concept of non-Euclidean geometry and analyze surfaces. 
 
 # Non-Euclidean Geometry
 Non-Euclidean geometry is geometry that rejects 
+
+
+
+
+
+### Refernces
+1.)Carl Friedrich Gauss. History of Math and Technology. (2024, October 14). https://www.historymath.com/carl-friedrich-gauss/ 
+
+2.)Defintion & History of Geometry. (n.d.). https://courses.aiu.edu/STATISTICS/4/SESSION 4 HISTORY AND DEFINITION OF GEOMETRY.pdf 
+
+3.)The Development of Non-Euclidean Geometry. The development of Non-Euclidean Geometry. (n.d.). https://www.math.brown.edu/tbanchof/Beyond3d/chapter9/section03.html#:~:text=His%20most%20significant%20contributions%20to%20geometry%20came%20in,was%20an%20astronomer%2C%20studying%20phenomena%20in%20the%20heavens. 
+
+4.)Encyclopædia Britannica, inc. (2024, September 28). Carl Friedrich Gauss. Encyclopædia Britannica. https://www.britannica.com/biography/Carl-Friedrich-Gauss 
+
+5.)Freudenthal, H. (2014, June 27). The main trends in the foundations of geometry in the 19th century. Studies in Logic and the Foundations of Mathematics. https://www.sciencedirect.com/science/article/abs/pii/S0049237X09706251 
+
+6.)Laboratory, N. H. M. F. (n.d.). Carl Friedrich Gauss. Magnet Academy. https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/carl-friedrich-gauss/ 
+
+7.)Robin Wilson. (n.d.). Mathematics in the modern age - the 19th century ... https://www.gresham.ac.uk/sites/default/files/transcript/Mathematics in the modern age - The 19th century Revolution or evolution.pdf 
 
