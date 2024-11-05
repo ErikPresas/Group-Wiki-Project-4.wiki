@@ -16,6 +16,7 @@ Non-Euclidean geometry is geometry that rejects the traditional rules that were 
 ![image](https://github.com/user-attachments/assets/9dc49c9a-7fd9-4ecb-99e3-d277f313c209)
 ***
 
+### N-Dimensional Vector Spaces
 
 # Arthur Cayley
 
@@ -43,7 +44,8 @@ The Klein bottle was created by the mathematician Felix Klein in 1882 who got th
 ![image](https://github.com/user-attachments/assets/35c49455-7947-4d90-a5ab-f9dc5bde8ba3)
 
 
-The tesseract also known as a hypercube was first introduced to the world in 1888 by Charles Howard Hinton. is a 4d object that is made up of only squares. This shape is a closed figure with all their lines having equal length and meeting at 90 degrees. The shape can be viewed within our third dimension by using 8 additional cubes
+The tesseract also known as a hypercube was first introduced to the world in 1888 by Charles Howard Hinton. is a 4d object that is made up of only squares. This shape is a closed figure with all their lines having equal length and meeting at 90 degrees. Some of the properties of the shape can be viewed within our third dimension by using 8 additional cubes, contains 16 vertices, and has 32 edges.
+
 ![image](https://github.com/user-attachments/assets/05c95a7a-8257-4ec7-b5e6-700cbbc807ec)
 
 
