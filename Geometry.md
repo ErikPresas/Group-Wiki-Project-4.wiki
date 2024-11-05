@@ -17,6 +17,7 @@ Non-Euclidean geometry is geometry that rejects the traditional rules that were 
 ***
 
 ### N-Dimensional Vector Spaces
+A vector space is a set that is closed under a finite amount of of both vector addition and scalar multiplication. A basic example is where every element is represented by a list of real numbers. 
 
 # Arthur Cayley
 
@@ -29,7 +30,7 @@ Projective Geometry is with the field of Euclidean geometry but the existence of
 
 
 ***
-# Interesting Shapes at the time
+# Felix Klein
 During the 19th century, many chan
 
 ### The Klein Bottle
