@@ -72,6 +72,8 @@ Britannica. (2024, October 26). _Ada Lovelace. Encyclopædia Britannica_. https:
 
 Britannica, T. Editors of Encyclopaedia (2024, September 14). _Adrien-Marie Legendre. Encyclopedia Britannica_. https://www.britannica.com/biography/Adrien-Marie-Legendre
 
+Britannica, T. Editors of Encyclopaedia (2002, August 30). _automorphism. Encyclopedia Britannica_. https://www.britannica.com/science/automorphism
+
 Britannica, T. Editors of Encyclopaedia (2024, September 3). _group theory. Encyclopedia Britannica_. https://www.britannica.com/science/group-theory
 
 Britannica, T. Editors of Encyclopaedia (2024, September 4). _Joseph Liouville. Encyclopedia Britannica_. https://www.britannica.com/biography/Joseph-Liouville
