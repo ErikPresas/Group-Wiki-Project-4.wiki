@@ -39,7 +39,11 @@ Cauchy would later expand upon the calculus in _Cours D’analyse_ when he wrote
  ![Screenshot 2024-11-05 021902](https://github.com/user-attachments/assets/fb54c578-d0c3-433f-8c33-55d9493f719e)
 ![Screenshot 2024-11-05 022538](https://github.com/user-attachments/assets/463fc09c-ab3b-4d4e-97c4-500308b303ee)
 https://digitalcommons.ursinus.edu/cgi/viewcontent.cgi?article=1011&context=triumphs_analysis
-Here is a graphical representation as well.
+
+In his third work _Calcul Diff’erentiel_ Cauchy set out to make differentiation clear. He laid a great foundation for those looking to learn about the many uses of differentiation with regards to rates of change. In this Triste he explains such skills as higher order differentiation and partial differentiation.
+
+# Conclusion 
+As math students we owe a great deal of thanks to Cauchy. Math textbooks are notoriously hard to understand, and for Cauchy to take great precautions to be as clear and precise as possible for his students, and by extension us, is quite honorable. When an educational text is vague it can lead to learners filling in gaps with intuition that may be incorrect; thus leading to confusion when they set out to apply their knowledge and are met with failure.  
 
 
 
