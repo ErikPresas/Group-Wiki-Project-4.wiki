@@ -29,6 +29,11 @@ https://old.maa.org/press/periodicals/convergence/mathematical-treasure-cauchy-s
 
 Pictured above are two pages from Cauchy’s most famous text Cours d’Analyse. It states that if two continuous functions are added or multiplied together, their sum or product is the same function of the sum or product of the same variables. Cauchy was no stranger to writing; having written hundreds of mathematical papers and memoirs. It is only natural that he would begin to write textbooks for the students attending his academy, E’cole Polytechnique. There was a belief held by the founders of the university that no mathematician is above writing textbooks containing elementary mathematics. This was regarded as a talent, for the mathematician must be able to clearly convey the content in the book. Cauchy was able to meet the challenge set by the faculty by publishing three texts that have gone on to inspire textbooks used to teach math today. (A history of mathematics). 
 
+# The Three Texts
+## _Cours D'analyse_
+The most important of the three texts written by Cauchy, _Cours D’analyse_ is the first textbook that Cauchy would write during his professorship. In the introduction of the book Cauchy expresses his main objective writing “I have sought to give them all the rigor that one requires in geometry, so that one will never have to resort to reasons drawn from the generality of algebra.” He wants to eliminate the obscurity and vagueness that reigned in the study of analysis. This is the book in which Cauchy presented his definition of a limit mentioned previously, which would go on to be used until the 1870’s. It is also in this book that Cauchy provided students with solid definitions and theorems for the basis of calculus; this includes continuity, differentiability, and definite integrals. It is very impressive how the definitions in the book resemble the ones we still use to this day. For example, he states “the function f(x) is continuous within given limits if between these limits an infinitely small increment _i_ in the variable x always produces an infinitely small increment, f (x+_i_)-f(x), in the function itself.” This practically parallels the definition written in modern calculus textbooks.
+
+## _Calcul Infinitesimal and Calcul Diff’erentiel_
 
 
 
