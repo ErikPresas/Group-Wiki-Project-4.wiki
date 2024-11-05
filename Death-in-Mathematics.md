@@ -62,27 +62,27 @@ After reading this you may or may not realize that you cannot help but think wha
 
 ## References
 
-Barile, M., Rowland, T., & Weisstein, E. (n.d.). Group automorphism. from Wolfram MathWorld. https://mathworld.wolfram.com/GroupAutomorphism.html 
+Barile, M., Rowland, T., & Weisstein, E. (n.d.). _Group automorphism. from Wolfram MathWorld_. https://mathworld.wolfram.com/GroupAutomorphism.html 
 
 Barrow-Green, J. and Kaplansky, I. (2024, October 21). _Évariste Galois. Encyclopedia Britannica_. https://www.britannica.com/biography/Evariste-Galois
 
 Britannica, T. Editors of Encyclopaedia (2024, September 11). _Ada Lovelace_. _Encyclopedia Britannica_. https://www.britannica.com/biography/Ada-Lovelace
 
-Britannica. (2024, October 26). Ada Lovelace. Encyclopædia Britannica. https://www.britannica.com/biography/Ada-Lovelace#/media/1/349551/218453 
+Britannica. (2024, October 26). _Ada Lovelace. Encyclopædia Britannica_. https://www.britannica.com/biography/Ada-Lovelace#/media/1/349551/218453 
 
-Britannica, T. Editors of Encyclopaedia (2024, September 14). Adrien-Marie Legendre. Encyclopedia Britannica. https://www.britannica.com/biography/Adrien-Marie-Legendre
+Britannica, T. Editors of Encyclopaedia (2024, September 14). _Adrien-Marie Legendre. Encyclopedia Britannica_. https://www.britannica.com/biography/Adrien-Marie-Legendre
 
-Britannica, T. Editors of Encyclopaedia (2024, September 3). group theory. Encyclopedia Britannica. https://www.britannica.com/science/group-theory
+Britannica, T. Editors of Encyclopaedia (2024, September 3). _group theory. Encyclopedia Britannica_. https://www.britannica.com/science/group-theory
 
-Britannica, T. Editors of Encyclopaedia (2024, September 4). Joseph Liouville. Encyclopedia Britannica. https://www.britannica.com/biography/Joseph-Liouville
+Britannica, T. Editors of Encyclopaedia (2024, September 4). _Joseph Liouville. Encyclopedia Britannica_. https://www.britannica.com/biography/Joseph-Liouville
 
 Britannica, T. Editors of Encyclopaedia (2024, August 1). _Niels Henrik Abel. Encyclopedia Britannica_. https://www.britannica.com/biography/Niels-Henrik-Abel
 
-Freiberger, Paul A. and Swaine, Michael R.. "Analytical Engine". Encyclopedia Britannica, 30 Oct. 2024, https://www.britannica.com/technology/Analytical-Engine. Accessed 5 November 2024.
+Freiberger, Paul A. and Swaine, Michael R.. _"Analytical Engine". Encyclopedia Britannica_, 30 Oct. 2024, https://www.britannica.com/technology/Analytical-Engine. Accessed 5 November 2024.
 
-Marchand, L. A. (2024, September 14). Lord Byron. Encyclopedia Britannica. https://www.britannica.com/biography/Lord-Byron-poet
+Marchand, L. A. (2024, September 14). _Lord Byron. Encyclopedia Britannica_. https://www.britannica.com/biography/Lord-Byron-poet
 
-National Cancer Institute. (n.d.). Uterine cancer-patient version. NCI. https://www.cancer.gov/types/uterine 
+National Cancer Institute. (n.d.). _Uterine cancer-patient version_. NCI. https://www.cancer.gov/types/uterine 
 
 Prielipp, R. W. (1969). _Niels Henrik Abel. The Mathematics Teacher_, 62(6), 482–484.
 
@@ -90,9 +90,9 @@ Sarton, G. (1921). _Evariste Galois. The Scientific Monthly_, 13(4), 363–375.
 
 Strawn, G. (2023). _Masterminds of Computer Design: Charles Babbage and Ada Lovelace. IT Professional_, IT Prof, 25(4), 7–10. https://doi.org/10.1109/MITP.2023.3297386 
 
-Struik, D. Jan (2024, April 6). Joseph-Louis Lagrange, comte de l’Empire. Encyclopedia Britannica. https://www.britannica.com/biography/Joseph-Louis-Lagrange-comte-de-lEmpire
+Struik, D. Jan (2024, April 6). _Joseph-Louis Lagrange, comte de l’Empire. Encyclopedia Britannica_. https://www.britannica.com/biography/Joseph-Louis-Lagrange-comte-de-lEmpire
 
-Weisstein, E. (n.d.). Bernoulli number. from Wolfram MathWorld. https://mathworld.wolfram.com/BernoulliNumber.html 
+Weisstein, E. (n.d.). _Bernoulli number. from Wolfram MathWorld_. https://mathworld.wolfram.com/BernoulliNumber.html 
 
 Wilson, R. (2018). _19th-Century Algebra. Mathematical Intelligencer_, 40(2), 98. https://doi.org/10.1007/s00283-017-9757-3
 
