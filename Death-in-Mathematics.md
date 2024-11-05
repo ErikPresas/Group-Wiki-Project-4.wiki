@@ -37,7 +37,7 @@ _Évariste Galois, detail of an engraving, 1848, after a drawing by Alfred Galoi
 
 ![A group automorphism is an isomorphism from a group to itself.](https://mathworld.wolfram.com/images/eps-svg/GroupAutomorphism_951.svg) 
 
-A group automorphism where it is an isomorphism from a group to itself where the group G = {1, -1, i, -1} https://mathworld.wolfram.com/images/eps-svg/GroupAutomorphism_951.svg (_**Note:**_ do not use dark mode it makes this really hard to see!)
+_A group automorphism where it is an isomorphism from a group to itself where the group is defined as G = {1, -1, i, -1} https://mathworld.wolfram.com/images/eps-svg/GroupAutomorphism_951.svg (**Note:** do not use dark mode it makes this really hard to see!)_
 
 
 ### Tragic End
@@ -55,6 +55,10 @@ A group automorphism where it is an isomorphism from a group to itself where the
 ***
 
 ##  Connections to Teaching
+
+# Conclusion
+
+After reading this you may or may not realize that you cannot help but think what would have happened to our past, but their future should these mathematicians had lived their full lives. Would these young mathematicians grow even more famous and advance math even further? or would they slowly fade into the background after their initial accomplishments. However, these mathematicians did not get to live their lives to the fullest and we could have possibly missed out on the greatest advancements to mathematics, which we cannot know because we cannot tell how far they could have progressed mathematics or not since the past is the past, not the future. We can always spend time talking about ifs, but we will truly never know what these mathematicians could have created or discovered if they had more time. Since, death is a natural occurrence in everyday life, and it is not uncommon to hear of someone attending a funeral at least once. So, even if death comes early, it is never too late to leave your mark in this work like these young mathematicians.
 
 ## References
 
