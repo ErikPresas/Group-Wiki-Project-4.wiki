@@ -16,7 +16,7 @@ Non-Euclidean geometry is geometry that rejects the traditional rules that were 
 ![image](https://github.com/user-attachments/assets/9dc49c9a-7fd9-4ecb-99e3-d277f313c209)
 ***
 
-### N-Dimensional Vector Spaces
+# N-Dimensional Vector Spaces
 A vector space is a set that is closed under a finite amount of of both vector addition and scalar multiplication. A basic example is where every element is represented by a list of real numbers. 
 
 # Arthur Cayley
